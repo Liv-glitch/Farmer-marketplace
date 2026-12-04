@@ -81,7 +81,7 @@ const Home = () => {
       {/* Footer */}
       <footer className="border-t py-8">
         <div className="container text-center text-sm text-muted-foreground">
-          <p>© 2026 PotatoMarket Kenya. All rights reserved.</p>
+          <p>© 2026 PotatoMarket Kenya. All rights reserved. (deploy test)</p>
         </div>
       </footer>
     </div>
