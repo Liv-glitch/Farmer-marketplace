@@ -112,7 +112,7 @@ export default function AuthCallback() {
                 <Button variant="outline" onClick={() => routeTo("/register-farmer")}>Register as farmer</Button>
                 <Button variant="outline" onClick={() => routeTo("/register-buyer")}>Register as buyer</Button>
               </div>
-              <Button className="w-full" onClick={() => routeTo("/login")}>Back to login</Button>
+              <Button className="w-full" onClick={() => routeTo("/login")}>Back to sign in</Button>
             </>
           ) : (
             <p className="text-sm text-muted-foreground">Please wait while we verify your account.</p>
