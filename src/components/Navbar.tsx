@@ -14,7 +14,7 @@ const Navbar = () => {
           {session && <Button variant="ghost" onClick={() => navigate(roleHome(session.role))}>Dashboard</Button>}
           <Button variant="outline" onClick={() => navigate("/register-farmer")}>Register as Farmer</Button>
           <Button variant="outline" onClick={() => navigate("/register-buyer")}>Register as Buyer</Button>
-          {session ? <Button variant="destructive" onClick={async () => { await signOut(); navigate('/login'); }}>Logout</Button> : <Button onClick={()=>navigate('/login')}>Sign In</Button>}
+          {session ? <Button variant="destructive" onClick={async () => { await signOut(); navigate('/login'); }}>Logout</Button> : <Button onClick={()=>navigate('/login')}>Log In</Button>}
         </div>
       </div>
     </nav>

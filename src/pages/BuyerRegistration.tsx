@@ -526,7 +526,7 @@ export default function BuyerRegistration() {
           </div>
 
           <p className="mt-6 text-center text-sm">
-            <Link to="/login" className="underline">Already have an account? Sign in</Link>
+            <Link to="/login" className="underline">Already have an account? Log in</Link>
           </p>
         </CardContent>
       </Card>

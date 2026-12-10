@@ -71,14 +71,14 @@ export default function Login() {
       <Card className="w-full shadow-lg">
         <CardHeader className="flex flex-col items-center space-y-3 pt-8">
           <img src="/logo.svg" alt="Farm Mall logo" className="h-16 w-16" />
-          <CardTitle className="text-2xl text-center">Sign In</CardTitle>
+          <CardTitle className="text-2xl text-center">Log In</CardTitle>
         </CardHeader>
         <CardContent className="px-8 pb-8">
           <form className="space-y-4" onSubmit={onSubmit}>
             <Input type="email" placeholder="Email" value={email} onChange={(e)=>setEmail(e.target.value)} required />
             <Input type="password" placeholder="Password" value={password} onChange={(e)=>setPassword(e.target.value)} required />
             {message && <p className="rounded-md border border-destructive/30 bg-destructive/10 px-3 py-2 text-sm text-destructive">{message}</p>}
-            <Button className="w-full" disabled={loading}>{loading ? "Signing in..." : "Sign In"}</Button>
+            <Button className="w-full" disabled={loading}>{loading ? "Logging in..." : "Log In"}</Button>
             <div className="relative py-1">
               <div className="absolute inset-0 flex items-center"><span className="w-full border-t" /></div>
               <div className="relative flex justify-center text-xs uppercase"><span className="bg-card px-2 text-muted-foreground">Or</span></div>

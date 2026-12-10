@@ -221,7 +221,7 @@ const Marketplace = () => {
             <DialogDescription>You need a buyer account to reserve farms. Sign in or create your buyer profile to continue.</DialogDescription>
           </DialogHeader>
           <div className="flex flex-col gap-2 pt-2">
-            <Button asChild><Link to="/login"><LogIn className="h-4 w-4 mr-2" /> Sign In</Link></Button>
+            <Button asChild><Link to="/login"><LogIn className="h-4 w-4 mr-2" /> Log In</Link></Button>
             <Button asChild variant="outline"><Link to="/register-buyer">Create Buyer Account</Link></Button>
           </div>
         </DialogContent>
